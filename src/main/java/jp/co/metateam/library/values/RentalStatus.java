@@ -2,6 +2,8 @@ package jp.co.metateam.library.values;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
+import java.util.Arrays;
+import java.util.List;
 
 @Getter
 @AllArgsConstructor
@@ -12,5 +14,8 @@ public enum RentalStatus implements Values {
     , CANCELED(3, "キャンセル");
 
     private final Integer value;
-    private final String text;  
+    private final String text; 
+        public static List<RentalStatus> list() {
+        return Arrays.asList(values());
+    } 
 }
