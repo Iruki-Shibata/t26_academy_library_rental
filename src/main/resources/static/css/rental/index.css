@@ -27,12 +27,12 @@
     table-layout: fixed;
 }
 
-#manage_table .manage_item_menu {
+#manage_table .icon_item_menu {
     display: flex;
     align-items: center;
 }
 
-#manage_table .manage_item_menu div:nth-of-type(1) {
+#manage_table .icon_item_menu div:nth-of-type(1) {
     margin-right: 10px;
 }
 

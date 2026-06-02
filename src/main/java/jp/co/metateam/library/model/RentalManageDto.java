@@ -11,6 +11,8 @@ import jakarta.validation.constraints.NotNull;
 @Setter
 public class RentalManageDto {
 
+    private Long id;
+
     @NotBlank(message = "社員番号は必須項目です")
     private String employeeId;
 
